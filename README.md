@@ -16,6 +16,5 @@
 
 ## Open source
 
-- [famiglia](https://github.com/anilsoylu/famiglia): agent skills that take code from plan to production.
-- [shipit](https://github.com/anilsoylu/shipit): the agent docs I clone into every new Expo or Next.js project.
+- [famiglia](https://github.com/anilsoylu/famiglia-agent-skills): agent skills that take code from plan to production.
 - [tweet-to-markdown](https://github.com/anilsoylu/tweet-to-markdown): Chrome extension that turns an X thread into one Markdown file.
