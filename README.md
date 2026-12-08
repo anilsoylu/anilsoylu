@@ -1,6 +1,9 @@
-# Anıl Soylu
-
-Senior full-stack engineer in Izmir, Türkiye. I build web and mobile products in TypeScript (Next.js, React Native with Expo, Node.js and Bun) and have shipped LLM features to production since late 2025. Open to remote full-time roles and contract work.
+<picture>
+  <source media="(max-width: 600px) and (pointer: coarse) and (prefers-color-scheme: dark)" srcset="card/phone-dark.svg">
+  <source media="(max-width: 600px) and (pointer: coarse)" srcset="card/phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="card/desk-dark.svg">
+  <img src="card/desk-light.svg" width="100%" alt="Anıl Soylu, Senior Full-Stack Engineer in İzmir, Türkiye. I build web and mobile products in TypeScript, and ship LLM features to production.">
+</picture>
 
 [anilsoylu.com](https://anilsoylu.com) · [LinkedIn](https://www.linkedin.com/in/anilsoylu94) · [X](https://x.com/anilsoylu) · [business.anilsoylu@gmail.com](mailto:business.anilsoylu@gmail.com)
 
